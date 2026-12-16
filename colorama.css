@@ -1,1 +1,951 @@
+    /* =========================================
+   BOTANICAL LUXE - PEACE LILY DESIGN
+   Colour Palette
+   Forest Green : #072928
+   Warm Ivory   : #F2EBDD
+   Sage         : #0F6F5B
    Champagne    : #C6A15B
+   Sand Beige   : #D8C18A
+   Charcoal     : #1A1A18
+========================================= */
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #F2EBDD;
+    color: #1A1A18;
+    font-family: "DM Sans", sans-serif;
+}
+
+
+/* =========================================
+   MAIN PAGE
+========================================= */
+
+.plant-page {
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+    max-width: 1600px;
+    min-height: 100vh;
+
+    margin: auto;
+    padding: 35px 5% 30px;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 25% 60%,
+            #D8C18A 0%,
+            transparent 45%
+        ),
+        #F2EBDD;
+}
+
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.back-button {
+    position: relative;
+    z-index: 10;
+
+    margin-bottom: 25px;
+    padding: 11px 23px;
+
+    border: 1px solid #C6A15B;
+    border-radius: 25px;
+
+    background: #072928;
+    color: #F2EBDD;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.back-button:hover {
+    background: #1A1A18;
+    transform: translateX(-3px);
+}
+
+
+/* =========================================
+   BACKGROUND DECORATION
+========================================= */
+
+.bg-leaf {
+    position: absolute;
+    z-index: -1;
+
+    background: #0F6F5B;
+    opacity: 0.25;
+
+    border-radius: 50%;
+}
+
+.bg-leaf-left {
+    width: 420px;
+    height: 420px;
+
+    left: -220px;
+    top: 250px;
+}
+
+.bg-leaf-right {
+    width: 350px;
+    height: 350px;
+
+    right: -180px;
+    bottom: 50px;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.header {
+    display: grid;
+    grid-template-columns: 0.9fr 1.5fr;
+
+    align-items: center;
+    gap: 35px;
+
+    position: relative;
+    z-index: 3;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.brand {
+    padding-top: 5px;
+}
+
+.brand-label {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 18px;
+
+    color: #C6A15B;
+
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.brand-label span {
+    width: 35px;
+    height: 1px;
+
+    background: #C6A15B;
+}
+
+.brand h1 {
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(60px, 6.5vw, 105px);
+
+    font-weight: 700;
+    line-height: 0.88;
+
+    letter-spacing: -2px;
+
+    color: #072928;
+}
+
+.brand h1 em {
+    display: block;
+
+    margin-left: 45px;
+    margin-top: 8px;
+
+    color: #0F6F5B;
+
+    font-style: italic;
+    font-weight: 600;
+}
+
+.tagline {
+    margin-top: 22px;
+
+    font-size: 11px;
+    letter-spacing: 3px;
+
+    color: #072928;
+}
+
+
+/* =========================================
+   CARE DETAILS
+========================================= */
+
+.care-details {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+
+    align-items: center;
+}
+
+.care-item {
+    text-align: center;
+
+    padding: 10px 8px;
+
+    border-right: 1px solid
+        rgba(24, 61, 50, 0.2);
+}
+
+.care-item:last-child {
+    border-right: none;
+}
+
+.care-icon {
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 12px;
+
+    border: 1px solid #C6A15B;
+    border-radius: 50%;
+
+    color: #072928;
+    font-size: 27px;
+
+    background: #D8C18A;
+}
+
+.care-item h3 {
+    font-size: 14px;
+    font-weight: 600;
+
+    margin-bottom: 10px;
+
+    color: #072928;
+}
+
+.care-item p {
+    font-size: 11px;
+    line-height: 1.6;
+
+    color: #1A1A18;
+}
+
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1.08fr;
+
+    gap: 45px;
+
+    align-items: center;
+
+    margin-top: 35px;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =========================================
+   LEFT PLANT SECTION
+========================================= */
+
+.plant-section {
+    position: relative;
+
+    height: 650px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =========================================
+   PLANT BACKGROUND CIRCLE
+========================================= */
+
+.plant-background {
+    position: absolute;
+
+    width: 75%;
+    height: 75%;
+
+    left: 12%;
+    top: 10%;
+
+    background: radial-gradient(
+        circle,
+        #0F6F5B,
+        #D8C18A 70%,
+        transparent 100%
+    );
+
+    border-radius: 50%;
+}
+
+
+/* =========================================
+   MAIN PLANT IMAGE
+========================================= */
+
+.main-plant {
+    position: absolute;
+    z-index: 3;
+
+    width: 82%;
+    height: 95%;
+
+    left: 18%;
+    bottom: 4%;
+
+    object-fit: contain;
+    object-position: center bottom;
+
+    background: transparent;
+
+    filter: drop-shadow(
+        0 18px 25px rgba(41, 47, 41, 0.25)
+    );
+}
+
+
+/* =========================================
+   PLANT PLATFORM
+========================================= */
+
+.plant-platform {
+    position: absolute;
+    z-index: 1;
+
+    width: 78%;
+    height: 65px;
+
+    left: 20%;
+    bottom: 3%;
+
+    background: linear-gradient(
+        135deg,
+        #C6A15B,
+        #0F6F5B
+    );
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 18px 30px rgba(41, 47, 41, 0.2);
+}
+
+
+/* =========================================
+   ADULT MEASUREMENT
+========================================= */
+
+.height-info {
+    position: absolute;
+    z-index: 5;
+
+    left: 0;
+    top: 8%;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+    gap: 20px;
+}
+
+
+/* Vertical measurement line */
+
+.height-line {
+    position: relative;
+
+    width: 1px;
+    height: 350px;
+
+    margin-left: 30px;
+
+    background: #C6A15B;
+}
+
+
+/* Measurement dots */
+
+.line-dot {
+    position: absolute;
+    left: -5px;
+
+    width: 10px;
+    height: 10px;
+
+    border-radius: 50%;
+
+    background: #072928;
+    border: 1px solid #C6A15B;
+}
+
+.top-dot {
+    top: 0;
+}
+
+.bottom-dot {
+    bottom: 0;
+}
+
+
+/* Measurement text */
+
+.height-text h3 {
+    font-family: "Playfair Display", serif;
+
+    font-size: 22px;
+    font-weight: 500;
+
+    line-height: 1.4;
+
+    margin-bottom: 12px;
+
+    color: #072928;
+}
+
+.height-text p {
+    font-family: "Playfair Display", serif;
+
+    font-size: 25px;
+    line-height: 1.4;
+
+    color: #072928;
+}
+
+.height-text p span {
+    display: block;
+
+    font-size: 18px;
+
+    color: #8B744B;
+}
+
+
+/* =========================================
+   FOOTER PILL
+========================================= */
+
+.footer {
+    position: absolute;
+    z-index: 6;
+
+    left: 5%;
+    bottom: 0;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 15px 25px;
+
+    border-radius: 40px;
+
+    background: #072928;
+
+    border: 1px solid #C6A15B;
+
+    box-shadow:
+        0 8px 20px rgba(41, 47, 41, 0.15);
+}
+
+.footer-leaf {
+    font-size: 25px;
+    color: #C6A15B;
+}
+
+.footer p {
+    font-size: 12px;
+    color: #F2EBDD;
+}
+
+.footer b {
+    color: #C6A15B;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   RIGHT INFORMATION
+========================================= */
+
+.information {
+    display: flex;
+    flex-direction: column;
+
+    gap: 22px;
+
+    min-width: 0;
+}
+
+
+/* =========================================
+   ABOUT CARD
+========================================= */
+
+.about-card {
+    position: relative;
+
+    min-height: 210px;
+
+    padding: 30px 35px;
+
+    overflow: hidden;
+
+    border-radius: 28px;
+
+    background: linear-gradient(
+        135deg,
+        #072928,
+        #1A1A18
+    );
+
+    border: 1px solid #C6A15B;
+
+    box-shadow:
+        0 10px 25px rgba(41, 47, 41, 0.12);
+}
+
+.about-content {
+    position: relative;
+    z-index: 2;
+}
+
+.about-card h2 {
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 32px;
+    font-weight: 500;
+    font-style: italic;
+
+    margin-bottom: 18px;
+
+    color: #F2EBDD;
+}
+
+.about-card h2 span {
+    width: 90px;
+    height: 1px;
+
+    background: #C6A15B;
+}
+
+.about-card p {
+    font-size: 15px;
+    line-height: 1.8;
+
+    color: #F2EBDD;
+}
+
+
+/* Decorative leaf */
+
+.about-decoration {
+    position: absolute;
+
+    right: -50px;
+    bottom: -100px;
+
+    width: 180px;
+    height: 250px;
+
+    background: #0F6F5B;
+
+    opacity: 0.2;
+
+    border-radius: 80% 0 80% 0;
+
+    transform: rotate(40deg);
+}
+
+
+/* =========================================
+   YOUNG / MATURE CARDS
+========================================= */
+
+.plant-types {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.type-card {
+    min-height: 330px;
+
+    padding: 22px 12px;
+
+    border-radius: 28px;
+
+    background: #D8C18A;
+
+    border: 1px solid #C6A15B;
+
+    box-shadow:
+        0 8px 20px rgba(41, 47, 41, 0.1);
+}
+
+.type-card h2 {
+    font-size: 20px;
+    font-weight: 600;
+
+    text-align: center;
+
+    margin-bottom: 18px;
+
+    color: #072928;
+}
+
+
+/* =========================================
+   PLANT + MEASUREMENT
+========================================= */
+
+.type-content {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    height: 245px;
+}
+
+
+/* Young and mature images */
+
+.type-content img {
+    width: 65%;
+    height: 245px;
+
+    object-fit: contain;
+    object-position: center bottom;
+
+    background: transparent;
+
+    filter: drop-shadow(
+        0 8px 12px rgba(41, 47, 41, 0.2)
+    );
+}
+
+
+/* Measurement section */
+
+.type-height {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    flex-shrink: 0;
+}
+
+
+/* Small vertical line */
+
+.small-line {
+    position: relative;
+
+    width: 1px;
+    height: 165px;
+
+    background: #072928;
+}
+
+.small-line span {
+    position: absolute;
+
+    left: -4px;
+
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+
+    background: #C6A15B;
+}
+
+.small-line span:first-child {
+    top: 0;
+}
+
+.small-line span:last-child {
+    bottom: 0;
+}
+
+
+/* Measurement text */
+
+.type-height p {
+    font-size: 11px;
+    line-height: 1.8;
+
+    color: #1A1A18;
+}
+
+
+/* =========================================
+   NATURE QUOTE
+========================================= */
+
+.nature-quote {
+    align-self: flex-end;
+
+    margin-top: 0;
+    margin-right: 15px;
+
+    font-family: "Parisienne", cursive;
+
+    font-size: 42px;
+
+    text-align: center;
+
+    color: #072928;
+
+    transform: rotate(-7deg);
+}
+
+.nature-quote span {
+    display: block;
+
+    font-size: 27px;
+    margin-top: 5px;
+
+    color: #C6A15B;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .plant-page {
+        padding: 30px 4%;
+    }
+
+    .header {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .care-details {
+        max-width: 100%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .plant-section {
+        height: 600px;
+    }
+
+    .main-plant {
+        width: 75%;
+        left: 18%;
+    }
+
+    .height-line {
+        height: 300px;
+    }
+
+    .footer {
+        bottom: 0;
+    }
+
+    .nature-quote {
+        align-self: center;
+    }
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .plant-page {
+        padding: 25px 5%;
+    }
+
+    .brand h1 {
+        font-size: 58px;
+    }
+
+    .brand h1 em {
+        margin-left: 25px;
+    }
+
+    .brand-label {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .tagline {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .care-details {
+        grid-template-columns: repeat(3, 1fr);
+        row-gap: 20px;
+    }
+
+    .care-item {
+        padding: 10px 5px;
+    }
+
+    .care-item:nth-child(3) {
+        border-right: none;
+    }
+
+    .care-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 22px;
+    }
+
+    .care-item h3 {
+        font-size: 12px;
+    }
+
+    .care-item p {
+        font-size: 10px;
+    }
+
+    .plant-section {
+        height: 450px;
+    }
+
+    .main-plant {
+        width: 85%;
+        height: 90%;
+        left: 15%;
+    }
+
+    .plant-platform {
+        height: 45px;
+    }
+
+    .height-info {
+        top: 8%;
+        gap: 15px;
+    }
+
+    .height-line {
+        height: 200px;
+        margin-left: 22px;
+    }
+
+    .height-text h3 {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    .height-text p {
+        font-size: 19px;
+    }
+
+    .height-text p span {
+        font-size: 13px;
+    }
+
+    .footer {
+        left: 0;
+        gap: 9px;
+        padding: 12px 15px;
+    }
+
+    .footer p {
+        font-size: 10px;
+    }
+
+    .about-card {
+        padding: 25px 20px;
+        min-height: auto;
+    }
+
+    .about-card h2 {
+        font-size: 25px;
+    }
+
+    .about-card h2 span {
+        width: 45px;
+    }
+
+    .about-card p {
+        font-size: 13px;
+    }
+
+    .plant-types {
+        grid-template-columns: 1fr;
+    }
+
+    .type-card {
+        min-height: 280px;
+    }
+
+    .type-content {
+        height: 205px;
+    }
+
+    .type-content img {
+        height: 205px;
+    }
+
+    .small-line {
+        height: 140px;
+    }
+
+    .nature-quote {
+        font-size: 35px;
+    }
+
+}
